@@ -1,7 +1,1 @@
-# Projekt Ansichtssache Website
-
-The website for the Projekt Ansichtssache project.
-
----
-
-Website originally designed by [@TheRedXD](https://github.com/TheRedXD).
+Automatically redirects visitors to the new Projekt Ansichtssache website: https://projekt-ansichtssache.vercel.app/
